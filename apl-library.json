@@ -1,0 +1,20 @@
+{
+  "name": "mixpanel",
+  "package": "mixpanel",
+  "version": "1.0.0",
+  "title": "مكتبة mixpanel — مكتبة mixpanel للغة APL للغة APL",
+  "description": "مكتبة mixpanel للغة APL. كلمات عربية للغة APL تلف حزمة mixpanel.",
+  "entry": "mixpanel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mixpanel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mixpanel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mixpanel"
+}
